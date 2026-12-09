@@ -1,7 +1,309 @@
-/*
-  ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
 
-  All of your CSS goes in this file.
+/*
+Name: Ahmed
+Design Concept: Frozen Glacier - Winter Wonderland
+
+Color Palette:
+Ice Blue: #BDEBFA
+Glacier Blue: #75CFF0
+Deep Blue: #258DBB
+Navy: #123456
+Snow White: #FFFFFF
+Frost: #EFFAFF
 */
+
+/* GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #203B55;
+    background-color: #EFFAFF;
+}
+
+/* DISCLAIMER */
+
+#disclaimer {
+    padding: 10px;
+    background-color: #DDF4FF;
+    color: #123456;
+    text-align: center;
+    border-bottom: 2px solid #75CFF0;
+}
+
+/* HEADER */
+
+#site-header {
+    background-color: #FFFFFF;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 3px solid #BDEBFA;
+    box-shadow: 0 3px 10px rgba(18, 52, 86, 0.1);
+}
+
+/* NAVIGATION */
+
+#main-nav {
+    background-color: #123456;
+}
+
+#main-nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#main-nav li {
+    position: relative;
+}
+
+#main-nav a {
+    display: block;
+    padding: 15px 20px;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#main-nav a:hover {
+    background-color: #258DBB;
+    color: #FFFFFF;
+}
+
+/* DROPDOWN MENU */
+
+#main-nav ul ul {
+    display: none;
+    position: absolute;
+    background-color: #123456;
+    min-width: 180px;
+    z-index: 10;
+}
+
+#main-nav li:hover > ul {
+    display: block;
+}
+
+/* LOGO */
+
+#logo {
+    padding: 20px;
+    text-align: center;
+}
+
+#logo img {
+    max-width: 220px;
+    height: auto;
+}
+
+/* MAIN CONTENT */
+
+#main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* HERO SECTION */
+
+#hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 25px;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(18, 52, 86, 0.1);
+}
+
+#hero img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+#hero h1 {
+    color: #123456;
+    font-size: 2.5rem;
+}
+
+#hero p {
+    color: #45627D;
+}
+
+/* BUTTONS */
+
+button,
+.button {
+    background-color: #258DBB;
+    color: #FFFFFF;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover,
+.button:hover {
+    background-color: #123456;
+}
+
+/* NEWS SECTION */
+
+#news {
+    margin-top: 35px;
+}
+
+#news h2,
+#events h2,
+#quick-links h2 {
+    color: #123456;
+    border-bottom: 3px solid #75CFF0;
+    padding-bottom: 8px;
+}
+
+#news-grid,
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+#news img,
+.news-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+#news article,
+.news-card {
+    background-color: #FFFFFF;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(18, 52, 86, 0.1);
+}
+
+#news a {
+    color: #258DBB;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#news a:hover {
+    color: #123456;
+}
+
+/* EVENTS */
+
+#events {
+    margin-top: 35px;
+    padding: 25px;
+    background-color: #DDF4FF;
+    border-radius: 12px;
+}
+
+#events li {
+    margin-bottom: 12px;
+}
+
+/* QUICK LINKS */
+
+#quick-links {
+    margin-top: 35px;
+}
+
+#quick-links ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+#quick-links a {
+    display: block;
+    padding: 15px;
+    background-color: #FFFFFF;
+    color: #123456;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid #BDEBFA;
+    border-radius: 10px;
+}
+
+#quick-links a:hover {
+    background-color: #BDEBFA;
+}
+
+/* FOOTER */
+
+#site-footer {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #123456;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+#site-footer a {
+    color: #BDEBFA;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    #news-grid,
+    .news-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #quick-links ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    #main {
+        width: 95%;
+    }
+
+    #hero {
+        grid-template-columns: 1fr;
+        padding: 18px;
+    }
+
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #main-nav ul {
+        flex-direction: column;
+    }
+
+    #main-nav ul ul {
+        position: static;
+    }
+
+    #news-grid,
+    .news-grid,
+    #quick-links ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+
